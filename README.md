@@ -1,6 +1,6 @@
 # Hi, I'm Nzubechi Valentine Ezeka 👋
 
-🎯 Aspiring Data Analyst based in Toronto, Canada  
+🎯 Data Analyst based in Toronto, Canada  
 📊 Passionate about turning data into meaningful insights  
 
 ---
@@ -21,7 +21,7 @@ This GitHub serves as my **learning portfolio**, where I document my progress, p
 - Data Cleaning
 - Data Visualization
 - Data Analysis
-- Basic Python (learning)
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
 
 ---
 
@@ -60,6 +60,7 @@ This GitHub serves as my **learning portfolio**, where I document my progress, p
 ![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-008080?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
 
 ## ⚙️ Workflow & Automation  
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoftpowerautomate&logoColor=white)
