@@ -34,12 +34,13 @@ This GitHub serves as my **learning portfolio**, where I document my progress, p
 
 ---
 
-## Featured Projects (Coming Soon)
+## 🚀 Featured Projects
 
-- Sales Data Analysis using Excel
-- Customer Order Analysis using SQL
-- Data Cleaning Project
-- Data Visualization Dashboard
+### 🏦 [Bank Customer Churn Analysis](https://github.com/Jiggydata/Bank-Churn-Analysis-)
+> Team project analyzing churn patterns across 10,000+ bank customers
+- **Tools:** Python, Pandas, Matplotlib, Seaborn
+- **Skills:** Data Cleaning, EDA, Data Visualization
+- **Completed:** June 2026 | NPower Canada Final Project
 
 ---
 
